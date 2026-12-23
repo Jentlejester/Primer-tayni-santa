@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d27">
+  <meta name="description" content="Демонстрационная ёлка Тайного Санты: выберите шар и узнайте, кому дарить подарок.">
+  <title>Тайный Санта — MISTLE</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <main>
+    <header class="heading">
+      <a class="brand" href="index.html" aria-label="MISTLE — начало">MISTLE<span>.</span></a>
+      <div class="ribbon"><h1>Тайный Санта</h1></div>
+      <h2 id="greeting">Привет, Пользователь 1!</h2>
+      <p>Выбери свой шарик и узнай, кому ты будешь дарить подарок.</p>
+    </header>
+    <section class="game" aria-label="Новогодняя ёлка с шарами">
+      <div class="tree-stage">
+        <div class="tree-glow" aria-hidden="true"></div>
+        <img class="tree-image" src="tree.svg" alt="" width="680" height="710">
+        <div class="star" aria-hidden="true"></div>
+        <div class="lights" id="lights" aria-hidden="true"></div>
+        <div class="ornaments" id="ornaments"></div>
+        <div class="presents" aria-hidden="true"><i class="gift gift-one"></i><i class="gift gift-two"></i><i class="gift gift-three"></i></div>
+      </div>
+      <div class="budget"><span>Бюджет подарка</span><strong id="budget">5 000 ₸</strong></div>
+      <div class="secret-note"><strong>Храни свою тайну!</strong><p>Пусть новогоднее чудо останется сюрпризом до самого праздника.</p></div>
+      <p class="demo-note">Демонстрационная версия</p>
+      <button type="button" class="reset" id="reset" hidden>Начать заново</button>
+    </section>
+  </main>
+  <dialog id="result" aria-labelledby="recipient">
+    <div class="result-content">
+      <button class="close" id="close" type="button" aria-label="Закрыть">×</button>
+      <div class="gift-symbol" aria-hidden="true"><i></i></div>
+      <p class="result-label">Твой получатель</p>
+      <h2 id="recipient">Пользователь 1</h2>
+      <p>Теперь ты знаешь, кому подарить подарок. Сохрани это имя в тайне до праздника.</p>
+      <div class="result-budget">Бюджет: <b id="result-budget">5 000 ₸</b></div>
+      <button class="confirm" id="confirm" type="button">Понятно!</button>
+    </div>
+  </dialog>
+</body>
+</html>
